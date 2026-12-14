@@ -1,2 +1,1 @@
-My favorite programming language is JavaScript.
-My favorite programming language is Python.
+My favorite programming language is JavaScript and TypeScript.
